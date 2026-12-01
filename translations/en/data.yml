@@ -251,8 +251,8 @@
 'other': 'Other'
 'social participation': 'Social participation'
 'participation in working life': 'Participation in working life'
-'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
-'a) branches of payment service providers': 'a) Branches of payment service providers'
+'(b) atms of national payment service providers': '(b) ATMs of national payment service providers'
+'(a) branches of payment service providers': '(a) Branches of payment service providers'
 'alpine': 'Alpine'
 'montane': 'Montane'
 'nival': 'Nival'
@@ -1297,6 +1297,8 @@ sex of victim: Gender of victims
 age of victim: Age of victims
 
 #Old stuff that may still be needed
+'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
+'a) branches of payment service providers': 'a) Branches of payment service providers'
 '+++symbols': 'Explanation of symbols'
 '+++0': 'less than half of 1 in the last digit occupied, but more than zero'
 '+++‒': 'no figures or magnitude zero'
