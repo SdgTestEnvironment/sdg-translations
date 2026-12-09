@@ -990,7 +990,7 @@
 #Z_10051_7
 '(7) net open position in foreign exchange to capital': '(7) Net open position in foreign exchange to capital'
 #Z_10072_1
-'state of migration policies': 'State of migration policies'
+'state of migration policies': 'State of Migration Policies'
 #Z_10073_1
 'persons who died during migration': 'Persons who died during migration'
 #Z_10074_1
@@ -1026,7 +1026,7 @@
 #Z_11032_1
 'cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically': 'Cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically'
 #Z_11041_1
-'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
+'government expenditure on protection of biodiversity and landscape and cultural services': 'Government expenditure on protection of biodiversity and landscape and cultural services'
 #Z_11061_1
 'municipal solid waste regularly collected and treated': 'Municipal solid waste regularly collected and treated'
 #Z_11061_2
@@ -1170,7 +1170,7 @@
 #Z_16013_1
 'prevalence rate of physical, psychological and sexual violence': 'Prevalence rate of physical, psychological and sexual violence'
 #Z_16014_1
-'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
+'feeling of (in)security of the population in its neighbourhood': 'Feeling of (in)security of the population in its neighbourhood'
 #Z_16014_2
 'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
 #Z_16021_1
@@ -1212,7 +1212,7 @@
 #Z_16101_1
 'verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists and associated media personnel': 'Verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists and associated media personnel'
 #Z_16102_1
-'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
+'public access to information': 'Public Access to Information'
 #Z_16111_1
 'membership global alliance of national human rights institutions (ganhri), category a': 'Membership Global Alliance of National Human Rights Institutions (GANHRI), Category A'
 #Z_17011_1
@@ -1316,8 +1316,11 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
+'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
 'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
+'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
 'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
 'mortality due to suicide': 'Mortality due to suicide'
 'births of young women': 'Births of young women'

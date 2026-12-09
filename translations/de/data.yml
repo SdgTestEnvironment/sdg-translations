@@ -990,7 +990,7 @@
 #Z_10051_7
 '(7) net open position in foreign exchange to capital': '7) Relation zwischen offener Fremdwährungsposition und regulatorischen Eigenmitteln'
 #Z_10072_1
-'state of migration policies': 'Status der Migrationspolitik'
+'state of migration policies': 'Stand der Migrationspolitik'
 #Z_10073_1
 'persons who died during migration': 'Personen, die während der Migration gestorben sind'
 #Z_10074_1
@@ -1026,7 +1026,7 @@
 #Z_11032_1
 'cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically': 'Städte mit einer regulär und demokratisch funktionierenden Struktur für die Direktbeteiligung der Zivilgesellschaft an Stadtplanung und -management'
 #Z_11041_1
-'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Staatsausgaben für Arten- und Landschaftsschutz (COFOG Abteilung 5.4)'
+'government expenditure on protection of biodiversity and landscape and cultural services': 'Staatsausgaben für Arten- und Landschaftsschutz sowie Kultur'
 #Z_11061_1
 'municipal solid waste regularly collected and treated': 'Siedlungsabfälle, die regelmäßig gesammelt und behandelt werden'
 #Z_11061_2
@@ -1170,7 +1170,7 @@
 #Z_16013_1
 'prevalence rate of physical, psychological and sexual violence': 'Prävalenzrate von physischer, psychischer und sexueller Gewalt'
 #Z_16014_1
-'feeling of (in)security of the population in its neighbourhood (after dark)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (nach Einbruch der Dunkelheit)'
+'feeling of (in)security of the population in its neighbourhood': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung'
 #Z_16014_2
 'population not living in an area with crime, violence or vandalism': 'Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt'
 #Z_16021_1
@@ -1212,7 +1212,7 @@
 #Z_16101_1
 'verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists and associated media personnel': 'Bestätigte Fälle von Tötung, Entführung, Verschwindenlassen, willkürlicher Inhaftierung und Folter von Journalistinnen und Journalisten sowie zugehörigem Medienpersonal'
 #Z_16102_1
-'total score from unesco survey on public access to information': 'Gesamtpunktzahl der UNESCO-Umfrage über den öffentlichen Zugang zu Informationen'
+'public access to information': 'Öffentlicher Zugang zu Informationen'
 #Z_16111_1
 'membership global alliance of national human rights institutions (ganhri), category a': 'Mitgliedschaft Global Alliance of National Human Rights Institutions (GANHRI), Kategorie A'
 #Z_17011_1
@@ -1322,8 +1322,11 @@ age of victim: Alter der Opfer
 '+++s': 'geschätzte Zahl'
 '+++-': 'nichts vorhanden'
 '+++X': 'Tabellenfach gesperrt, weil Aussage nicht sinnvoll'
+'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Staatsausgaben für Arten- und Landschaftsschutz (COFOG Abteilung 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Staatsausgaben für Kultur (COFOG Abteilung 8.2)'
+'feeling of (in)security of the population in its neighbourhood (after dark)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (nach Einbruch der Dunkelheit)'
 'feeling of (in)security of the population in its neighbourhood (during the day)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (tagsüber)'
+'total score from unesco survey on public access to information': 'Gesamtpunktzahl der UNESCO-Umfrage über den öffentlichen Zugang zu Informationen'
 'mortality due to exposure to forces of nature': 'Sterblichkeit infolge von Exposition gegenüber Naturkräften'
 'mortality due to suicide': 'Sterblichkeit infolge von Suizid'
 'births of young women': 'Geburten junger Frauen'
