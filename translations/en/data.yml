@@ -86,9 +86,10 @@
 'availability': 'Availability'
 'completeness of disaggregation': 'Completeness of disaggregation'
 'conversion': 'Conversion'
+'time of day': 'Time of day'
 'outcome of the application process': 'Outcome of the application process'
 'disability status': 'Disability status'
-'migration policy area': 'Migration policy area'
+'migration policy domain': 'Migration policy domain'
 'food chain stage': 'Food chain stage'
 'economic activity': 'Economic activity'
 'ecosystem': 'Ecosystem'
@@ -99,7 +100,7 @@
 'land': 'Land'
 'degree of feelings of insecurity': 'Degree of feelings of insecurity'
 'purpose': 'Purpose'
-'typ of essential service': 'Typ of essential service'
+'functions of government': 'Functions of government'
 'proportion of household expenditures on health': 'Proportion of household expenditures on health'
 'income considered': 'Income considered'
 'sdg indicator': 'SDG indicator'
@@ -251,8 +252,8 @@
 'other': 'Other'
 'social participation': 'Social participation'
 'participation in working life': 'Participation in working life'
-'(b) atms of national payment service providers': '(b) ATMs of national payment service providers'
-'(a) branches of payment service providers': '(a) Branches of payment service providers'
+'(b) atms': '(b) ATMs'
+'(a) branches': '(a) Branches'
 'alpine': 'Alpine'
 'montane': 'Montane'
 'nival': 'Nival'
@@ -271,14 +272,16 @@
 'victim of volcanic eruption': 'Victim of volcanic eruption'
 'no': 'No'
 'yes': 'Yes'
-'protection of biodiversity and landscape (cofog 5.4)': 'Protection of biodiversity and landscape (COFOG 5.4)'
-'cultural services (cofog 8.2)': 'Cultural services (COFOG 8.2)'
+'protection of biodiversity and landscape': 'Protection of biodiversity and landscape'
+'cultural services': 'Cultural services'
 'commitments': 'Commitments'
 'fully disaggregated': 'Fully disaggregated'
 'not disaggregated': 'Not disaggregated'
 'partially disaggregated': 'Partially disaggregated'
 'by un factors': 'By UN factors'
 'by national factors': 'By national factors'
+'during the day': 'During the day'
+'after dark': 'After dark'
 'admissible applications': 'Admissible applications'
 'rejected applications': 'Rejected applications'
 'mobility impaired people': 'Mobility impaired people'
@@ -1024,8 +1027,6 @@
 'cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically': 'Cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically'
 #Z_11041_1
 'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
-#Z_11041_2
-'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
 #Z_11061_1
 'municipal solid waste regularly collected and treated': 'Municipal solid waste regularly collected and treated'
 #Z_11061_2
@@ -1172,8 +1173,6 @@
 'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
 #Z_16014_2
 'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
-#Z_16014_3
-'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
 #Z_16021_1
 'children at acute risk of harm with signs of abuse': 'Children at acute risk of harm with signs of abuse'
 #Z_16022_1
@@ -1297,8 +1296,12 @@ sex of victim: Gender of victims
 age of victim: Age of victims
 
 #Old stuff that may still be needed
+'migration policy area': 'Migration policy area'
+'typ of essential service': 'Typ of essential service'
 'b) atms of national payment service providers': 'b) ATMs of national payment service providers'
 'a) branches of payment service providers': 'a) Branches of payment service providers'
+'protection of biodiversity and landscape (cofog 5.4)': 'Protection of biodiversity and landscape (COFOG 5.4)'
+'cultural services (cofog 8.2)': 'Cultural services (COFOG 8.2)'
 '+++symbols': 'Explanation of symbols'
 '+++0': 'less than half of 1 in the last digit occupied, but more than zero'
 '+++‒': 'no figures or magnitude zero'
@@ -1313,6 +1316,8 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
+'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
 'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
 'mortality due to suicide': 'Mortality due to suicide'
 'births of young women': 'Births of young women'
