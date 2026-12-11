@@ -145,6 +145,7 @@
 "'time series '": 'Zeitreihe'
 'tourism industries': 'Wirtschaftszweig'
 'mode of transport': 'Verkehrsträger'
+'treaty status and implementation': 'Vertragsstatus und Umsetzung'
 'type of disease': 'Art der Erkrankung'
 'form of abuse': 'Form der Misshandlung'
 'type of account': 'Kontenart'
@@ -354,11 +355,12 @@
 'very unsafe': 'Sehr unsicher'
 'biodiversity': 'Biodiversität'
 'forestry sector': 'Forstsektor'
-'education': 'Bildung'
-'health': 'Gesundheit'
-'social protection': 'Soziale Sicherung'
+'education': 'Bildungswesen'
+'health service': 'Gesundheitswesen'
+'social security': 'Soziale Sicherung'
 'greater 10 %': 'Größer 10 %'
 'greater 25 %': 'Größer 25 %'
+'implementation': 'Ratifizierung und Beitritt'
 'equivalised disposable income (net income including social transfers)': 'Verfügbares Äquivalenzeinkommen (Nettoeinkommen inkl. Sozialtransfers)'
 'equivalised market income (gross income without social transfers)': 'Marktäquivalenzeinkommen (Bruttoeinkommen ohne Sozialtransfers)'
 '4.2.2 (5 years)': '4.2.2 (5 Jahre)'
@@ -427,6 +429,7 @@
 'minimum requirement level ii': 'Mindestniveau Stufe II'
 'annual values': 'Jährliche Werte'
 'moving four-year average': 'Gleitender Vierjahresdurchschnitt'
+'ratification and accession': 'Ratifizierung und Beitritt'
 'commercial company': 'Kommerzielles Unternehmen'
 'gene bank': 'Genbank'
 'increase project': 'INCREASE-Projekt'
@@ -900,7 +903,7 @@
 #Z_08051_1
 'average hourly earnings of employees': 'Durchschnittlicher Stundenverdienst von Beschäftigten'
 #Z_08051_2
-'gender pay gap': 'Verdienstabstand'
+'unadjusted gender pay gap': 'Unbereinigter Gender Pay Gap'
 #Z_08052_1
 'unemployment rate': 'Erwerbslosenquote'
 #Z_08061_1
@@ -1102,9 +1105,7 @@
 #Z_14091_1
 'degree of recognition and protection of access rights for small-scale fisheries': 'Umsetzungsgrad der Anerkennung und des Schutzes von Zugangsrechten für Kleinfischerei'
 #Z_14101_1
-'score for the implementation of unclos and ist two implementing agreements': 'Punktzahl der Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
-#Z_14101_2
-'score for the ratification of and accession to unclos and ist two implementing agreements': 'Punktzahl für die Ratifikation und den Beitritt zu dem Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
+'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its two implementing agreements': 'Stand der Ratifizierung, des Beitritts und der nationalen Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner beiden Durchführungsübereinkommen'
 #Z_15011_1
 'forest area as a proportion of total land area': 'Waldfläche im Verhältnis zur gesamten Landfläche'
 #Z_15012_1
@@ -1308,6 +1309,8 @@ age of victim: Alter der Opfer
 'a) branches of payment service providers': 'a) Zweigstellen von Zahlungsverkehrsdienstleistern'
 'protection of biodiversity and landscape (cofog 5.4)': 'Arten- und Landschaftsschutz (COFOG 5.4)'
 'cultural services (cofog 8.2)': 'Kultur (COFOG 8.2)'
+'health': 'Gesundheit'
+'social protection': 'Soziale Sicherung'
 '+++symbols': 'Zeichenerklärung'
 '+++0': 'weniger als die Hälfte von 1 in der letzten besetzten Stelle, jedoch mehr als nichts'
 '+++‒': 'nichts vorhanden'
@@ -1324,6 +1327,8 @@ age of victim: Alter der Opfer
 '+++X': 'Tabellenfach gesperrt, weil Aussage nicht sinnvoll'
 'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Staatsausgaben für Arten- und Landschaftsschutz (COFOG Abteilung 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Staatsausgaben für Kultur (COFOG Abteilung 8.2)'
+'score for the implementation of unclos and ist two implementing agreements': 'Punktzahl der Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
+'score for the ratification of and accession to unclos and ist two implementing agreements': 'Punktzahl für die Ratifikation und den Beitritt zu dem Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
 'feeling of (in)security of the population in its neighbourhood (after dark)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (nach Einbruch der Dunkelheit)'
 'feeling of (in)security of the population in its neighbourhood (during the day)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (tagsüber)'
 'total score from unesco survey on public access to information': 'Gesamtpunktzahl der UNESCO-Umfrage über den öffentlichen Zugang zu Informationen'
@@ -1499,6 +1504,7 @@ age of victim: Alter der Opfer
 'education (wz-code p)': 'Erziehung und Unterricht (WZ-Abschnitt P)'
 'level of water stress: share of withdrawal in renewable water resources': 'Nutzung der Wasserressourcen: Anteil der Entnahme an den erneuerbaren Wasserressourcen'
 'level of water stress: share of withdrawal in renewable water resources, excluding cooling water': 'Nutzung der Wasserressourcen: Anteil der Entnahme an den erneuerbaren Wasserressourcen (ohne Kühlwasser)'
+'gender pay gap': 'Verdienstabstand'
 '1) contracting party to the international treaty on pgrfa': '1) Vertragspartei des Internationalen Vertrags über PGRFA'
 '2) contracting party to the nagoya protocol': '2) Vertragspartei des Nagoya-Protokolls'
 '3) existence of legislative, administrative and policy frameworks or measures reported through the online reporting system on compliance with the international treaty on pgrfa': '3) Vorhandensein rechtlicher, administrativer und politischer Rahmenbedingungen oder Maßnahmen, die über das Online-Berichtssystem zur Einhaltung des Internationalen Vertrags über PGRFA gemeldet werden'

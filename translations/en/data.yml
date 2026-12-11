@@ -145,6 +145,7 @@
 "'time series '": 'Time series'
 'tourism industries': 'Tourism Industries'
 'mode of transport': 'Mode of transport'
+'treaty status and implementation': 'Treaty status and implementation'
 'type of disease': 'Type of disease'
 'form of abuse': 'Form of abuse'
 'type of account': 'Type of account'
@@ -355,10 +356,11 @@
 'biodiversity': 'Biodiversity'
 'forestry sector': 'Forestry sector'
 'education': 'Education'
-'health': 'Health'
-'social protection': 'Social protection'
+'health service': 'Health service'
+'social security': 'Social security'
 'greater 10 %': 'Greater 10 %'
 'greater 25 %': 'Greater 25 %'
+'implementation': 'Implementation'
 'equivalised disposable income (net income including social transfers)': 'Equivalised disposable income (net income including social transfers)'
 'equivalised market income (gross income without social transfers)': 'Equivalised market income (gross income without social transfers)'
 '4.2.2 (5 years)': '4.2.2 (5 years)'
@@ -427,6 +429,7 @@
 'minimum requirement level ii': 'Minimum requirement level II'
 'annual values': 'Annual values'
 'moving four-year average': 'Moving four-year average'
+'ratification and accession': 'Ratification and accession'
 'commercial company': 'Commercial company'
 'gene bank': 'Gene bank'
 'increase project': 'INCREASE project'
@@ -900,7 +903,7 @@
 #Z_08051_1
 'average hourly earnings of employees': 'Average hourly earnings of employees'
 #Z_08051_2
-'gender pay gap': 'Gender Pay Gap'
+'unadjusted gender pay gap': 'Unadjusted Gender Pay Gap'
 #Z_08052_1
 'unemployment rate': 'Unemployment rate'
 #Z_08061_1
@@ -1102,9 +1105,7 @@
 #Z_14091_1
 'degree of recognition and protection of access rights for small-scale fisheries': 'Degree of recognition and protection of access rights for small-scale fisheries'
 #Z_14101_1
-'score for the implementation of unclos and ist two implementing agreements': 'Score for the implementation of UNCLOS and ist two implementing agreements'
-#Z_14101_2
-'score for the ratification of and accession to unclos and ist two implementing agreements': 'Score for the ratification of and accession to UNCLOS and ist two implementing agreements'
+'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its two implementing agreements': 'Status of ratification, accession to and national implementation of the United Nations Convention on the Law of the Sea (UNCLOS) and its two implementing agreements'
 #Z_15011_1
 'forest area as a proportion of total land area': 'Forest area as a proportion of total land area'
 #Z_15012_1
@@ -1302,6 +1303,8 @@ age of victim: Age of victims
 'a) branches of payment service providers': 'a) Branches of payment service providers'
 'protection of biodiversity and landscape (cofog 5.4)': 'Protection of biodiversity and landscape (COFOG 5.4)'
 'cultural services (cofog 8.2)': 'Cultural services (COFOG 8.2)'
+'health': 'Health'
+'social protection': 'Social protection'
 '+++symbols': 'Explanation of symbols'
 '+++0': 'less than half of 1 in the last digit occupied, but more than zero'
 '+++‒': 'no figures or magnitude zero'
@@ -1318,6 +1321,8 @@ age of victim: Age of victims
 '+++X': 'cell blocked for logical reasons'
 'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
+'score for the implementation of unclos and ist two implementing agreements': 'Score for the implementation of UNCLOS and ist two implementing agreements'
+'score for the ratification of and accession to unclos and ist two implementing agreements': 'Score for the ratification of and accession to UNCLOS and ist two implementing agreements'
 'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
 'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
 'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
@@ -1493,6 +1498,7 @@ age of victim: Age of victims
 'education (wz-code p)': 'Education (WZ-code P)'
 'level of water stress: share of withdrawal in renewable water resources': 'Level of water stress: share of withdrawal in renewable water resources'
 'level of water stress: share of withdrawal in renewable water resources, excluding cooling water': 'Level of water stress: share of withdrawal in renewable water resources, excluding cooling water'
+'gender pay gap': 'Gender Pay Gap'
 '1) contracting party to the international treaty on pgrfa': '1) Contracting party to the International Treaty on PGRFA'
 '2) contracting party to the nagoya protocol': '2) Contracting party to the Nagoya Protocol'
 '3) existence of legislative, administrative and policy frameworks or measures reported through the online reporting system on compliance with the international treaty on pgrfa': '3) Existence of legislative, administrative and policy frameworks or measures reported through the Online Reporting System on Compliance with the International Treaty on PGRFA'
