@@ -145,7 +145,7 @@
 "'time series '": 'Zeitreihe'
 'tourism industries': 'Wirtschaftszweig'
 'mode of transport': 'Verkehrsträger'
-'treaty status and implementation': 'Vertragsstatus und Umsetzung'
+'ratification/accession and national implementation': 'Ratifizierung/Beitritt und nationale Umsetzung'
 'type of disease': 'Art der Erkrankung'
 'form of abuse': 'Form der Misshandlung'
 'type of account': 'Kontenart'
@@ -681,7 +681,7 @@
 #Z_01061_1
 'commitments and gross disbursements of official development assistance for poverty reduction': 'Zusagen und Bruttoauszahlungen öffentlicher Entwicklungsleistungen zur Minderung der Armut'
 #Z_01062_1
-'government expenditure': 'Staatsausgaben'
+'government expenditure on selected essential services': 'Staatsausgaben für ausgewählte Grundleistungen'
 #Z_01063_1
 'government expenditure on social protection': 'Staatsausgaben für soziale Sicherung'
 #Z_02011_1
@@ -1105,7 +1105,7 @@
 #Z_14091_1
 'degree of recognition and protection of access rights for small-scale fisheries': 'Umsetzungsgrad der Anerkennung und des Schutzes von Zugangsrechten für Kleinfischerei'
 #Z_14101_1
-'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its two implementing agreements': 'Stand der Ratifizierung, des Beitritts und der nationalen Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner beiden Durchführungsübereinkommen'
+'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its implementing agreements': 'Stand der Ratifizierung, des Beitritts und der nationalen Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner Durchführungsübereinkommen'
 #Z_15011_1
 'forest area as a proportion of total land area': 'Waldfläche im Verhältnis zur gesamten Landfläche'
 #Z_15012_1
@@ -1173,7 +1173,7 @@
 #Z_16014_1
 'feeling of (in)security of the population in its neighbourhood': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung'
 #Z_16014_2
-'population not living in an area with crime, violence or vandalism': 'Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt'
+'population who do not consider crime, violence or vandalism in their neighbourhood to be a problem': 'Bevölkerung, für die Kriminalität, Gewalt oder Vandalismus in ihrer Wohnumgebung kein Problem darstellt'
 #Z_16021_1
 'children at acute risk of harm with signs of abuse': 'Akute Kindeswohlgefährdung mit Anzeichen für Misshandlung'
 #Z_16022_1
@@ -1325,11 +1325,13 @@ age of victim: Alter der Opfer
 '+++s': 'geschätzte Zahl'
 '+++-': 'nichts vorhanden'
 '+++X': 'Tabellenfach gesperrt, weil Aussage nicht sinnvoll'
+'government expenditure': 'Staatsausgaben'
 'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Staatsausgaben für Arten- und Landschaftsschutz (COFOG Abteilung 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Staatsausgaben für Kultur (COFOG Abteilung 8.2)'
 'score for the implementation of unclos and ist two implementing agreements': 'Punktzahl der Umsetzung des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
 'score for the ratification of and accession to unclos and ist two implementing agreements': 'Punktzahl für die Ratifikation und den Beitritt zu dem Seerechtsübereinkommens der Vereinten Nationen (SRÜ) und seiner zwei Zusatzübereinkommen'
 'feeling of (in)security of the population in its neighbourhood (after dark)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (nach Einbruch der Dunkelheit)'
+'population not living in an area with crime, violence or vandalism': 'Bevölkerung, in deren Wohnumgebung es keine Kriminalität, Gewalt oder Vandalismus gibt'
 'feeling of (in)security of the population in its neighbourhood (during the day)': '(Un)Sicherheitsgefühl der Bevölkerung in ihrer Wohnumgebung (tagsüber)'
 'total score from unesco survey on public access to information': 'Gesamtpunktzahl der UNESCO-Umfrage über den öffentlichen Zugang zu Informationen'
 'mortality due to exposure to forces of nature': 'Sterblichkeit infolge von Exposition gegenüber Naturkräften'

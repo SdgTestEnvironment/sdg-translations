@@ -145,7 +145,7 @@
 "'time series '": 'Time series'
 'tourism industries': 'Tourism Industries'
 'mode of transport': 'Mode of transport'
-'treaty status and implementation': 'Treaty status and implementation'
+'ratification/accession and national implementation': 'Ratification/accession and national implementation'
 'type of disease': 'Type of disease'
 'form of abuse': 'Form of abuse'
 'type of account': 'Type of account'
@@ -681,7 +681,7 @@
 #Z_01061_1
 'commitments and gross disbursements of official development assistance for poverty reduction': 'Commitments and gross disbursements of Official Development Assistance for poverty reduction'
 #Z_01062_1
-'government expenditure': 'Government expenditure'
+'government expenditure on selected essential services': 'Government expenditure on selected essential services'
 #Z_01063_1
 'government expenditure on social protection': 'Government expenditure on social protection'
 #Z_02011_1
@@ -1105,7 +1105,7 @@
 #Z_14091_1
 'degree of recognition and protection of access rights for small-scale fisheries': 'Degree of recognition and protection of access rights for small-scale fisheries'
 #Z_14101_1
-'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its two implementing agreements': 'Status of ratification, accession to and national implementation of the United Nations Convention on the Law of the Sea (UNCLOS) and its two implementing agreements'
+'status of ratification, accession to and national implementation of the united nations convention on the law of the sea (unclos) and its implementing agreements': 'Status of ratification, accession to and national implementation of the United Nations Convention on the Law of the Sea (UNCLOS) and its implementing agreements'
 #Z_15011_1
 'forest area as a proportion of total land area': 'Forest area as a proportion of total land area'
 #Z_15012_1
@@ -1173,7 +1173,7 @@
 #Z_16014_1
 'feeling of (in)security of the population in its neighbourhood': 'Feeling of (in)security of the population in its neighbourhood'
 #Z_16014_2
-'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
+'population who do not consider crime, violence or vandalism in their neighbourhood to be a problem': 'Population who do not consider crime, violence or vandalism in their neighbourhood to be a problem'
 #Z_16021_1
 'children at acute risk of harm with signs of abuse': 'Children at acute risk of harm with signs of abuse'
 #Z_16022_1
@@ -1319,11 +1319,13 @@ age of victim: Age of victims
 '+++s': 'estimated data'
 '+++-': 'no figures or magnitude zero'
 '+++X': 'cell blocked for logical reasons'
+'government expenditure': 'Government expenditure'
 'government expenditure on protection of biodiversity and landscape (cofog division 5.4)': 'Government expenditure on protection of biodiversity and landscape (COFOG division 5.4)'
 'government expenditure on cultural services (cofog division 8.2)': 'Government expenditure on cultural services (COFOG division 8.2)'
 'score for the implementation of unclos and ist two implementing agreements': 'Score for the implementation of UNCLOS and ist two implementing agreements'
 'score for the ratification of and accession to unclos and ist two implementing agreements': 'Score for the ratification of and accession to UNCLOS and ist two implementing agreements'
 'feeling of (in)security of the population in its neighbourhood (after dark)': 'Feeling of (in)security of the population in its neighbourhood (after dark)'
+'population not living in an area with crime, violence or vandalism': 'Population not living in an area with crime, violence or vandalism'
 'feeling of (in)security of the population in its neighbourhood (during the day)': 'Feeling of (in)security of the population in its neighbourhood (during the day)'
 'total score from unesco survey on public access to information': 'Total Score from UNESCO Survey on Public Access to Information'
 'mortality due to exposure to forces of nature': 'Mortality due to exposure to forces of nature'
